@@ -5,7 +5,7 @@
  - [Cadastrar professor](link)
  - [Cadastrar aluno](link)
  - [Cadastrar responsável](link)
- - [Cadastrar turma](link)
+ - [Cadastrar turma](https://github.com/vininascimento/test/wiki/Cadastro-de-turmas)
 
 ## Acadêmico
  - [Enturmar aluno](link)
